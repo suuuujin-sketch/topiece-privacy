@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보 처리방침 | Privacy Policy — ToPiece</title>
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --surface: #ffffff;
+      --ink: #1a1410;
+      --muted: #6b6560;
+      --accent: #b87c4c;
+      --border: #e8e2d9;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo',
+        'Noto Sans KR', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 24px 24px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: -0.5px;
+    }
+    header p { font-size: 13px; color: var(--muted); margin-top: 6px; }
+
+    .lang-nav {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 16px 24px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .lang-nav a {
+      padding: 6px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      text-decoration: none;
+      transition: background 0.15s, color 0.15s;
+    }
+    .lang-nav a:hover, .lang-nav a.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 24px 80px;
+    }
+
+    section { margin-bottom: 40px; }
+    section + section { border-top: 1px solid var(--border); padding-top: 40px; }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 18px 0 8px;
+    }
+    p { color: var(--muted); margin-bottom: 10px; }
+    ul, ol {
+      padding-left: 20px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th {
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 700;
+      text-align: left;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+    }
+    td {
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      vertical-align: top;
+    }
+    tr:nth-child(even) td { background: #fdfbf8; }
+
+    .callout {
+      background: #fff8f0;
+      border: 1px solid #f0ddc8;
+      border-radius: var(--radius);
+      padding: 14px 18px;
+      font-size: 14px;
+      color: #7a5530;
+      margin: 14px 0;
+    }
+    .callout strong { color: #5a3a1a; }
+
+    a { color: var(--accent); }
+
+    .lang-section { display: none; }
+    .lang-section.visible { display: block; }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 480px) {
+      h2 { font-size: 16px; }
+      .container { padding: 24px 16px 60px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ToPiece (투피스)</h1>
+  <p>개인정보 처리방침 &nbsp;·&nbsp; Privacy Policy</p>
+</header>
+
+<div class="lang-nav">
+  <a href="#" class="active" onclick="showLang('ko', this); return false;">한국어</a>
+  <a href="#" onclick="showLang('en', this); return false;">English</a>
+</div>
+
+<!-- ==============================
+     한국어 버전
+     ============================== -->
+<div id="lang-ko" class="lang-section visible">
+<div class="container">
+
+  <p style="color:var(--muted); font-size:14px; margin-bottom:32px;">
+    시행일: 2026년 7월 2일 &nbsp;|&nbsp; 최종 수정일: 2026년 7월 2일
+  </p>
+
+  <section>
+    <h2><span class="num">1</span> 개요</h2>
+    <p>
+      ToPiece(이하 "서비스")는 커플이 매일 함께 기록을 남기는 앱입니다.
+      본 개인정보 처리방침은 서비스를 이용하는 과정에서 수집·이용·저장·공유되는 정보의 범위와 방법을 설명합니다.
+    </p>
+    <p>
+      서비스를 이용함으로써 본 방침에 동의하는 것으로 간주합니다.
+      동의하지 않을 경우 서비스 이용을 중단해 주세요.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span> 수집하는 정보</h2>
+
+    <h3>① 계정 정보</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>항목</th><th>수집 시점</th><th>목적</th></tr>
+        <tr><td>이메일 주소</td><td>회원가입</td><td>계정 식별, 비밀번호 재설정</td></tr>
+        <tr><td>닉네임</td><td>회원가입 / 수정 시</td><td>앱 내 표시명</td></tr>
+        <tr><td>프로필 사진</td><td>선택적 업로드</td><td>파트너 식별, 앱 내 표시</td></tr>
+      </table>
+    </div>
+
+    <h3>② 조각(Piece) 콘텐츠</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>조각 종류</th><th>수집 정보</th><th>목적</th></tr>
+        <tr><td>사진 조각</td><td>갤러리에서 선택한 이미지</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>메모 조각</td><td>입력한 텍스트 (최대 1,000자)</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>음성 조각</td><td>마이크로 녹음한 오디오 (최대 30초)</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>위치 조각</td><td>도시명 및 국가 코드</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>단어 조각</td><td>입력한 단어 1개</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>색상 조각</td><td>선택한 색상(HEX값)</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>바이브 조각</td><td>슬라이더 수치 (0~100)</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>질문 조각</td><td>시스템 질문에 대한 답변 텍스트</td><td>오늘의 기록 저장·공유</td></tr>
+        <tr><td>코멘트</td><td>공개 후 작성한 텍스트 메시지</td><td>파트너와 소통</td></tr>
+      </table>
+    </div>
+
+    <h3>③ 기기 및 서비스 이용 정보</h3>
+    <ul>
+      <li><strong>푸시 알림 토큰</strong> — Expo Push Token. 알림 발송에 사용됩니다.</li>
+      <li><strong>커플 연결 정보</strong> — 초대 코드, 연결 날짜, 파트너 ID. 커플 기능 제공에 사용됩니다.</li>
+      <li><strong>함께한 시간</strong> — 사용자가 직접 입력한 숫자(분). 통계 제공에 사용됩니다.</li>
+      <li><strong>앱 설정</strong> — 알림 수신 여부, 진동 설정. 기기 로컬 또는 서버에 저장됩니다.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>수집하지 않는 정보</strong><br>
+      정밀 GPS 좌표, 연락처, 캘린더, 건강 데이터, 광고 식별자(IDFA/GAID), 제3자 소셜 계정 정보(카카오·구글 로그인 시 이메일만 수집)는 수집하지 않습니다.
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span> 정보의 이용 목적</h2>
+    <ul>
+      <li>커플 간 일상 기록의 저장 및 상호 공개(Reveal)</li>
+      <li>파트너 연결(초대 코드) 및 앱 내 관계 유지</li>
+      <li>조각 완성·공개·코멘트·윙크 등 푸시 알림 발송</li>
+      <li>통계(연속 기록일, 함께한 시간 등) 계산 및 표시</li>
+      <li>구독(Plus 플랜) 처리 및 혜택 제공</li>
+      <li>서비스 오류 감지 및 개선</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span> 정보의 보관 및 보호</h2>
+    <ul>
+      <li>모든 데이터는 <strong>Supabase(PostgreSQL)</strong> 및 <strong>Supabase Storage</strong>에 암호화 전송(HTTPS/TLS)되어 저장됩니다.</li>
+      <li>미디어 파일(사진·음성)은 서명된 URL(Signed URL)로만 접근 가능하며, 공개 전 파트너도 접근할 수 없습니다.</li>
+      <li>행 수준 보안(Row Level Security, RLS)을 적용하여 자신과 파트너의 데이터만 접근 가능합니다.</li>
+      <li>회원 탈퇴 또는 계정 삭제 요청 시 30일 이내에 개인 데이터를 삭제합니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span> 제3자 제공 및 외부 서비스</h2>
+
+    <div class="table-wrap">
+      <table>
+        <tr><th>서비스</th><th>제공 정보</th><th>목적</th><th>개인정보처리방침</th></tr>
+        <tr>
+          <td>Supabase</td>
+          <td>계정·콘텐츠 전체</td>
+          <td>데이터베이스 및 파일 저장</td>
+          <td><a href="https://supabase.com/privacy" target="_blank">링크</a></td>
+        </tr>
+        <tr>
+          <td>Expo (EAS)</td>
+          <td>푸시 토큰</td>
+          <td>푸시 알림 발송</td>
+          <td><a href="https://expo.dev/privacy" target="_blank">링크</a></td>
+        </tr>
+        <tr>
+          <td>RevenueCat</td>
+          <td>구독 상태, 익명 사용자 ID</td>
+          <td>인앱 결제 처리</td>
+          <td><a href="https://www.revenuecat.com/privacy" target="_blank">링크</a></td>
+        </tr>
+        <tr>
+          <td>Google (Firebase)</td>
+          <td>Android 푸시 토큰</td>
+          <td>Android 푸시 알림</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">링크</a></td>
+        </tr>
+        <tr>
+          <td>Apple (APNs)</td>
+          <td>iOS 푸시 토큰</td>
+          <td>iOS 푸시 알림</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank">링크</a></td>
+        </tr>
+      </table>
+    </div>
+
+    <p>위 외 제3자에게 개인정보를 판매하거나 제공하지 않습니다.</p>
+    <p>법령에 따른 수사기관의 요청이 있는 경우 법률이 허용하는 범위 내에서 정보를 제공할 수 있습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span> 이용자의 권리</h2>
+    <ul>
+      <li><strong>열람 및 수정</strong> — 앱 내 프로필 화면에서 닉네임·사진을 직접 수정할 수 있습니다.</li>
+      <li><strong>삭제</strong> — 개별 조각은 공개 전 직접 삭제 가능합니다. 계정 전체 삭제는 아래 이메일로 요청해주세요.</li>
+      <li><strong>동의 철회</strong> — 앱 설정에서 푸시 알림 수신을 언제든 거부할 수 있습니다.</li>
+      <li><strong>이동성</strong> — 본인의 기록 데이터 내보내기를 요청할 수 있습니다(개발 중).</li>
+    </ul>
+    <p>권리 행사는 <strong><a href="mailto:suuuujin99@gmail.com">suuuujin99@gmail.com</a></strong>로 요청하시면 30일 이내 처리합니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span> 미성년자 보호</h2>
+    <p>
+      ToPiece는 만 14세 미만 아동을 대상으로 하지 않습니다.
+      만 14세 미만 이용자가 계정을 생성한 사실을 인지하는 경우 즉시 해당 데이터를 삭제합니다.
+      보호자께서 이를 발견하신 경우 아래 이메일로 연락 주십시오.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span> 앱 권한 안내</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>권한</th><th>사용 목적</th><th>필수 여부</th></tr>
+        <tr><td>카메라 / 사진 라이브러리</td><td>사진 조각 업로드, 프로필 사진 설정</td><td>선택</td></tr>
+        <tr><td>마이크</td><td>음성 조각 녹음</td><td>선택</td></tr>
+        <tr><td>푸시 알림</td><td>조각 완성·공개·코멘트·윙크 알림</td><td>선택</td></tr>
+        <tr><td>생체 인증 / Face ID</td><td>앱 잠금(로컬 기기 인증, 서버 미전송)</td><td>선택</td></tr>
+      </table>
+    </div>
+    <p>권한을 허용하지 않아도 해당 기능 외 서비스 이용에는 지장이 없습니다.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span> 방침 변경</h2>
+    <p>
+      본 방침이 변경될 경우 앱 내 공지 또는 이메일을 통해 사전 안내합니다.
+      중요한 변경의 경우 최소 7일 전에 안내하며, 변경 후 계속 서비스를 이용할 경우 개정된 방침에 동의한 것으로 봅니다.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span> 문의</h2>
+    <p>개인정보 관련 문의, 열람·삭제·수정 요청:</p>
+    <ul>
+      <li>운영자: 김수진</li>
+      <li>이메일: <a href="mailto:suuuujin99@gmail.com">suuuujin99@gmail.com</a></li>
+    </ul>
+  </section>
+
+</div>
+</div><!-- /lang-ko -->
+
+
+<!-- ==============================
+     English Version
+     ============================== -->
+<div id="lang-en" class="lang-section">
+<div class="container">
+
+  <p style="color:var(--muted); font-size:14px; margin-bottom:32px;">
+    Effective Date: July 2, 2026 &nbsp;|&nbsp; Last Updated: July 2, 2026
+  </p>
+
+  <section>
+    <h2><span class="num">1</span> Overview</h2>
+    <p>
+      ToPiece ("we," "our," or "the Service") is a couples journaling app that lets partners
+      exchange daily records. This Privacy Policy explains what information we collect, how we
+      use it, and your choices.
+    </p>
+    <p>
+      By using ToPiece, you agree to this Policy. If you disagree, please stop using the Service.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span> Information We Collect</h2>
+
+    <h3>① Account Information</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Item</th><th>When Collected</th><th>Purpose</th></tr>
+        <tr><td>Email address</td><td>Sign-up</td><td>Account identification, password reset</td></tr>
+        <tr><td>Nickname</td><td>Sign-up / edit</td><td>Display name within the app</td></tr>
+        <tr><td>Profile photo</td><td>Optional upload</td><td>Partner identification, in-app display</td></tr>
+      </table>
+    </div>
+
+    <h3>② Piece (Journal) Content</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Piece Type</th><th>Data Collected</th><th>Purpose</th></tr>
+        <tr><td>Photo</td><td>Image selected from gallery</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Memo</td><td>Text input (up to 1,000 chars)</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Audio</td><td>Microphone recording (up to 30 sec)</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Location</td><td>City name and country code</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Word</td><td>Single word input</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Color</td><td>Selected color (HEX value)</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Vibe</td><td>Slider value (0–100)</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Question</td><td>Text answer to a system prompt</td><td>Daily record storage &amp; sharing</td></tr>
+        <tr><td>Comment</td><td>Text message after reveal</td><td>Communication with partner</td></tr>
+      </table>
+    </div>
+
+    <h3>③ Device & Service Usage Information</h3>
+    <ul>
+      <li><strong>Push notification token</strong> — Expo Push Token used to deliver alerts.</li>
+      <li><strong>Couple connection data</strong> — Invite code, connection date, partner user ID.</li>
+      <li><strong>Time together</strong> — User-entered number (minutes) for statistics.</li>
+      <li><strong>App settings</strong> — Notification preferences, haptic settings.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>What we do NOT collect:</strong><br>
+      Precise GPS coordinates, contacts, calendar data, health data, advertising identifiers
+      (IDFA/GAID), or third-party social profile data beyond email (for OAuth sign-in).
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span> How We Use Your Information</h2>
+    <ul>
+      <li>Storing daily pieces and coordinating the mutual Reveal between partners</li>
+      <li>Partner connection (invite code) and relationship management</li>
+      <li>Sending push notifications (piece complete, reveal, comment, wink)</li>
+      <li>Calculating and displaying statistics (streak, time together, etc.)</li>
+      <li>Processing Plus subscription and delivering benefits</li>
+      <li>Detecting and fixing service errors</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span> Data Storage & Security</h2>
+    <ul>
+      <li>All data is transmitted via <strong>HTTPS/TLS</strong> and stored in <strong>Supabase (PostgreSQL)</strong> and <strong>Supabase Storage</strong>.</li>
+      <li>Media files (photos, audio) are accessible only via time-limited Signed URLs. Partners cannot access each other's media before the daily Reveal.</li>
+      <li>Row Level Security (RLS) ensures each user can only access their own and their partner's data.</li>
+      <li>Upon account deletion request, personal data is removed within 30 days.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span> Third-Party Services</h2>
+
+    <div class="table-wrap">
+      <table>
+        <tr><th>Service</th><th>Data Shared</th><th>Purpose</th><th>Privacy Policy</th></tr>
+        <tr>
+          <td>Supabase</td>
+          <td>All account &amp; content data</td>
+          <td>Database and file storage</td>
+          <td><a href="https://supabase.com/privacy" target="_blank">Link</a></td>
+        </tr>
+        <tr>
+          <td>Expo (EAS)</td>
+          <td>Push token</td>
+          <td>Push notification delivery</td>
+          <td><a href="https://expo.dev/privacy" target="_blank">Link</a></td>
+        </tr>
+        <tr>
+          <td>RevenueCat</td>
+          <td>Subscription status, anonymous user ID</td>
+          <td>In-app purchase processing</td>
+          <td><a href="https://www.revenuecat.com/privacy" target="_blank">Link</a></td>
+        </tr>
+        <tr>
+          <td>Google (Firebase)</td>
+          <td>Android push token</td>
+          <td>Android push notifications</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">Link</a></td>
+        </tr>
+        <tr>
+          <td>Apple (APNs)</td>
+          <td>iOS push token</td>
+          <td>iOS push notifications</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank">Link</a></td>
+        </tr>
+      </table>
+    </div>
+
+    <p>We do not sell or share your personal information with any other third parties.</p>
+    <p>We may disclose information if required by law or valid legal process.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span> Your Rights</h2>
+    <ul>
+      <li><strong>Access &amp; edit</strong> — Update your nickname and photo directly in the Profile screen.</li>
+      <li><strong>Deletion</strong> — Delete individual pieces before reveal. For full account deletion, email us below.</li>
+      <li><strong>Withdraw consent</strong> — Turn off push notifications at any time in app settings.</li>
+      <li><strong>Data portability</strong> — Request an export of your record data (feature in development).</li>
+    </ul>
+    <p>To exercise these rights, email <a href="mailto:suuuujin99@gmail.com">suuuujin99@gmail.com</a>. We will respond within 30 days.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span> Children's Privacy</h2>
+    <p>
+      ToPiece is not directed to children under 14 (or 13 in the United States).
+      If we become aware that a child under 14 has created an account, we will promptly delete
+      the associated data. Please contact us if you believe this has occurred.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span> App Permissions</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Permission</th><th>Purpose</th><th>Required?</th></tr>
+        <tr><td>Camera / Photo Library</td><td>Photo piece upload, profile photo</td><td>Optional</td></tr>
+        <tr><td>Microphone</td><td>Audio piece recording</td><td>Optional</td></tr>
+        <tr><td>Push Notifications</td><td>Piece complete, reveal, comment, wink alerts</td><td>Optional</td></tr>
+        <tr><td>Biometrics / Face ID</td><td>App lock (local authentication only, not sent to server)</td><td>Optional</td></tr>
+      </table>
+    </div>
+    <p>Denying any permission only disables that specific feature; the rest of the Service remains available.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span> Changes to This Policy</h2>
+    <p>
+      We will notify you of material changes via in-app notice or email at least 7 days before
+      they take effect. Continued use of the Service after changes constitutes acceptance of
+      the updated Policy.
+    </p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span> Contact Us</h2>
+    <p>For privacy inquiries, access, deletion, or correction requests:</p>
+    <ul>
+      <li>Developer: 김수진</li>
+      <li>Email: <a href="mailto:suuuujin99@gmail.com">suuuujin99@gmail.com</a></li>
+    </ul>
+  </section>
+
+</div>
+</div><!-- /lang-en -->
+
+<footer>
+  &copy; 2025 ToPiece &nbsp;·&nbsp; <a href="mailto:suuuujin99@gmail.com">suuuujin99@gmail.com</a>
+</footer>
+
+<script>
+  function showLang(lang, el) {
+    document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('visible'));
+    document.querySelectorAll('.lang-nav a').forEach(a => a.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('visible');
+    el.classList.add('active');
+  }
+</script>
+</body>
+</html>
